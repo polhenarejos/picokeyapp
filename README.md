@@ -54,7 +54,7 @@ Latest installers for macOS, Windows and Linux are available here:
 ## 📚 Documentation
 
 Full user guide:  
-https://www.picokeys.com/picokeyapp/user-guide
+https://docs.picokeys.com/picokeyapp/
 
 ---
 
