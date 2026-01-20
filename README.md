@@ -58,6 +58,24 @@ https://docs.picokeys.com/picokeyapp/
 
 ---
 
+## Snapshots
+Home
+<img width="1212" height="940" alt="Home" src="https://github.com/user-attachments/assets/727c52b7-6bd0-4700-b8bf-3156108f31a0" />
+
+Configure
+<img width="1212" height="940" alt="Configuration" src="https://github.com/user-attachments/assets/bd309fdc-a77f-46a8-a140-919bea5efdca" />
+
+Security
+<img width="1212" height="1049" alt="Security" src="https://github.com/user-attachments/assets/07e89edd-f91a-4358-a8f9-7d8c17bf1971" />
+
+Slots
+<img width="1212" height="1049" alt="Slots" src="https://github.com/user-attachments/assets/10e37858-e5bc-4b61-93b3-ca4b1d938deb" />
+
+Firmware
+<img width="1212" height="1049" alt="Firmware" src="https://github.com/user-attachments/assets/b6a70ba4-cc91-4e22-b028-916c57f4aa6e" />
+
+---
+
 ## 📝 License
 
 The **application binaries** are released under the license included in this repository.  
