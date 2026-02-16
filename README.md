@@ -95,7 +95,7 @@ PIV
 <img width="1146" height="846" alt="piv-2" src="https://github.com/user-attachments/assets/704d6c05-23ee-41d1-ad38-d87f763b8f00" />
 
 Firmware
-<img width="1212" height="1049" alt="Firmware" src="https://github.com/user-attachments/assets/b6a70ba4-cc91-4e22-b028-916c57f4aa6e" />
+<img width="1146" height="846" alt="firmware" src="https://github.com/user-attachments/assets/1e1a5f64-c769-4bd1-8e01-c43b79d82875" />
 
 ---
 
