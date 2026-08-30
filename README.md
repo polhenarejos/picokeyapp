@@ -18,7 +18,7 @@ This repository contains **public releases**, **documentation**, and **firmware 
 
 Latest installers for macOS, Windows and Linux are available here:
 
-👉 **https://www.picokeys.com/picokeyapp**
+👉 **[https://www.picokeys.com/picokeyapp/](https://www.picokeys.com/picokeyapp)**
 
 ---
 
@@ -58,44 +58,44 @@ https://docs.picokeys.com/picokeyapp/
 
 ---
 
-## Snapshots
+## Screenshots
 
 Home
-<img width="1146" height="846" alt="home" src="https://github.com/user-attachments/assets/c08965c6-7041-49c5-8f00-c4ee1731abab" />
+<img width="1146" height="846" alt="home" src="https://docs.picokeys.com/assets/images/picokeyapp/home.png" />
 
 Configure
-<img width="1146" height="846" alt="configuration" src="https://github.com/user-attachments/assets/49ffbd34-2fb2-417b-8de1-550e42aedd95" />
+<img width="1146" height="846" alt="configuration" src="https://docs.picokeys.com/assets/images/picokeyapp/configuration.png" />
 
 Security
-<img width="1146" height="846" alt="security" src="https://github.com/user-attachments/assets/5f48132d-8c21-45ac-adc1-2687bdea36a0" />
+<img width="1146" height="846" alt="security" src="https://docs.picokeys.com/assets/images/picokeyapp/security.png" />
 
 Passkeys
-<img width="1146" height="846" alt="passkeys" src="https://github.com/user-attachments/assets/5976b8b5-21e4-4b47-aa1b-d476d2ba5f51" />
+<img width="1146" height="846" alt="passkeys" src="https://docs.picokeys.com/assets/images/picokeyapp/fido/passkeys.png" />
 
 Slots
-<img width="1146" height="846" alt="slots" src="https://github.com/user-attachments/assets/78e79e27-0133-4de4-a992-ac3601f6667c" />
+<img width="1146" height="846" alt="slots" src="https://docs.picokeys.com/assets/images/picokeyapp/fido/slots.png" />
 
 Accounts
-<img width="1146" height="846" alt="accounts" src="https://github.com/user-attachments/assets/931743a3-62c1-45e7-84c3-84e53e968446" />
+<img width="1146" height="846" alt="accounts" src="https://docs.picokeys.com/assets/images/picokeyapp/fido/accounts.png" />
 
 HSM
-<img width="1146" height="846" alt="management" src="https://github.com/user-attachments/assets/10af4233-a896-4be2-aa86-d97f8ac44bd3" />
+<img width="1146" height="846" alt="management" src="https://docs.picokeys.com/assets/images/picokeyapp/hsm/management.png" />
 
 Advance Cipher
-<img width="1146" height="846" alt="cipher-decrypt" src="https://github.com/user-attachments/assets/25c86691-0982-464f-863b-f9b9ea7f8e9f" />
+<img width="1146" height="846" alt="cipher-decrypt" src="https://docs.picokeys.com/assets/images/picokeyapp/hsm/cipher-encrypt.png" />
 
 Hierarchical Deterministic Operations
-<img width="1146" height="846" alt="hd-derive" src="https://github.com/user-attachments/assets/1e7bff06-ac9e-462c-acc9-0cb1c32de415" />
+<img width="1146" height="846" alt="hd-derive" src="https://docs.picokeys.com/assets/images/picokeyapp/hsm/hd-derive.png" />
 
 OpenPGP
-<img width="1146" height="846" alt="management-basic-1" src="https://github.com/user-attachments/assets/9386792a-1ce9-47d0-bea0-8595f12745aa" />
+<img width="1146" height="846" alt="management-basic-1" src="https://docs.picokeys.com/assets/images/picokeyapp/openpgp/management-basic-1.png" />
 
 PIV
-<img width="1146" height="846" alt="piv-1" src="https://github.com/user-attachments/assets/1c978a23-fa89-4285-894f-fc3b31f69770" />
-<img width="1146" height="846" alt="piv-2" src="https://github.com/user-attachments/assets/704d6c05-23ee-41d1-ad38-d87f763b8f00" />
+<img width="1146" height="846" alt="piv-1" src="https://docs.picokeys.com/assets/images/picokeyapp/openpgp/piv-1.png" />
+<img width="1146" height="846" alt="piv-2" src="https://docs.picokeys.com/assets/images/picokeyapp/openpgp/piv-2.png" />
 
 Firmware
-<img width="1146" height="846" alt="firmware" src="https://github.com/user-attachments/assets/1e1a5f64-c769-4bd1-8e01-c43b79d82875" />
+<img width="1146" height="846" alt="firmware" src="https://docs.picokeys.com/assets/images/picokeyapp/firmware.png" />
 
 ---
 
